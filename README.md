@@ -75,8 +75,8 @@ I build software products, launch technology ventures, and share what I learn th
 
 <a href="https://github.com/cangokceaslan">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://gh-heat.anishroy.com/api/cangokceaslan/svg?mode=dark&amp;bg=0d1117&amp;colors=21262d,604818,926a1b,d29922,f2cc60">
-    <img width="100%" alt="Daily GitHub contributions over the past year" src="https://gh-heat.anishroy.com/api/cangokceaslan/svg?mode=light&amp;bg=ffffff&amp;colors=eff1f3,fae9af,eac461,d29922,9a6700">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=cangokceaslan&amp;days=365&amp;theme=dark&amp;line_color=%23d29922&amp;area_color=%23d29922&amp;hide_title=true&amp;hide_metrics=true">
+    <img width="100%" alt="GitHub contribution activity trend over the last 365 days" src="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=cangokceaslan&amp;days=365&amp;theme=light&amp;line_color=%239a6700&amp;area_color=%23d4a72c&amp;hide_title=true&amp;hide_metrics=true">
   </picture>
 </a>
 
